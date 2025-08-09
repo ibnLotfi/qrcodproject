@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | QR code component</title>
+
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Jacquard+24&family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+    body,
+    html {
+      --Slate-300: hsl(212, 45%, 89%);
+      --Slate-900: hsl(218, 44%, 22%);
+      --Slate-500: hsl(216, 15%, 48%);
+      background: var(--Slate-300);
+      height: 100%;
+      margin: 0;
+    }
+
+    main {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100%;
+    }
+
+    .card-content {
+      text-align: center;
+    }
+
+    .qr-code-card {
+      align-items: center;
+      background: white;
+      width: 320px;
+      height: 500px;
+      padding: 16px 16px 16px 16px;
+      border-radius: 20px;
+      box-shadow: 0 25px 25px 0 rgba(0,0,0,0.0477);
+    }
+
+    .card-title {
+      font-family: "Outfit", sans-serif;
+      font-weight: bold;
+      font-size: 22px;
+      line-height: 120%;
+      letter-spacing: 0px;
+      color: var(--Slate-900);
+    }
+
+    .card-text {
+      font-family: "Outfit", sans-serif;
+      font-weight: normal;
+      font-size: 15px;
+      line-height: 140%;
+      letter-spacing: 0.2px;
+      color: var(--Slate-500);
+      
+    }
+
+    .img-card {
+      margin-bottom: 16px;
+    }
+
+    .image-qr-code {
+      width: 100%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    @media (max-width: 480px){
+      
+    }
+    /* .attribution {
+      font-size: 11px;
+      display: none;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    } */
+  </style>
+</head>
+
+<body>
+  <main>
+    <article class="qr-code-card">
+      <div class="img-card">
+        <img class="image-qr-code" src="images/image-qr-code.png" alt="qr-code">
+      </div>
+      <div class="card-content">
+        <h1 class="card-title">Improve your front-end skills by building projects</h1>
+        <p class="card-text">Scan the QR code to visit Frontend Mentor and take your coding skills to the next level</p>
+      </div>
+    </article>
+  </main>
+
+  <!-- 
+
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge" target="_blank">Frontend Mentor</a>.
+    Coded by <a href="#">IBMDev</a>.
+  </div> -->
+</body>
+
+</html>
